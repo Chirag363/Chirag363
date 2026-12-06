@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/48/db/d3/48dbd3dd282e90737625bda891e34f1b.gif" width="330" alt="Coding" />
+#<img src="https://www.reddit.com/r/VinlandSaga/comments/11o6tg0/when_its_all_set_and_done_thorfinn_gonna_be_top_3/" width="330" alt="Coding" />
+
 
 # Chirag Patil
 
